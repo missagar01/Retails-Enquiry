@@ -27,7 +27,7 @@ const App = () => {
   const [tabs, setTabs] = useState([]); // State to hold the tabs preference
 
   // Spreadsheet ID for Google Sheets data
-  const SPREADSHEET_ID = "15_ZUjQA-cSyFMt-70BxPBWVUZ185ioQzTqt5ElWXaZk"; // Your Tracker's Spreadsheet ID
+  const SPREADSHEET_ID = "103XkJ87OcWXbocgnfEhotFrVPx3HUGBSoyi_QzWGXKU"; // Your Tracker's Spreadsheet ID
 
   useEffect(() => {
     const auth = localStorage.getItem("isAuthenticated");

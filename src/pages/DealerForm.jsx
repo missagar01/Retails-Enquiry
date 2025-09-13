@@ -44,9 +44,9 @@ function DealerForm() {
   const { currentUser, isAuthenticated } = useContext(AuthContext)
   const userRole = currentUser?.role || "User" // Default to "User" if not available
 
-  const SPREADSHEET_ID_FOR_DEALER_SIZES = "15_ZUjQA-cSyFMt-70BxPBWVUZ185ioQzTqt5ElWXaZk"
+  const SPREADSHEET_ID_FOR_DEALER_SIZES = "103XkJ87OcWXbocgnfEhotFrVPx3HUGBSoyi_QzWGXKU"
   const APPS_SCRIPT_URL_FOR_SUBMISSION =
-    "https://script.google.com/macros/s/AKfycby8tWRO5JWFmJmDECvf85x8baVHqXNfePy-w_tpk0ZL3lrby_M2Z9jNoRvlLokFIQ8/exec"
+    "https://script.google.com/macros/s/AKfycbwqwhS8AYUEGaT_kcSF5sO-mckxzU64H7a9WzOEVGBgvcYyJalEBWq7bTqiCBOCH8DjDQ/exec"
 
   const DEFAULT_DEALER_SIZES = ['Small', 'Medium', 'Large'];
 
@@ -131,7 +131,7 @@ function DealerForm() {
     setIsLoadingSalesPersons(true)
     setErrorSalesPersons(null)
     try {
-      const MASTER_SHEET_GID = "1319416673" // GID for the master sheet
+      const MASTER_SHEET_GID = "736188116" // GID for the master sheet
       // Query to select column G. We will filter header and malformed data on client-side.
       const tq = encodeURIComponent("select G where G is not null") // Removed offset 1 as it was unreliable
 

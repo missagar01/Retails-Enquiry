@@ -37,7 +37,7 @@ export default function TrackerDialog({
   });
 
   const APPS_SCRIPT_URL =
-    "https://script.google.com/macros/s/AKfycby8tWRO5JWFmJmDECvf85x8baVHqXNfePy-w_tpk0ZL3lrby_M2Z9jNoRvlLokFIQ8/exec";
+    "https://script.google.com/macros/s/AKfycbwqwhS8AYUEGaT_kcSF5sO-mckxzU64H7a9WzOEVGBgvcYyJalEBWq7bTqiCBOCH8DjDQ/exec";
 
   const statuses = masterData
     ? [...new Set(masterData
